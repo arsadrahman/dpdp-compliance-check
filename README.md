@@ -56,7 +56,7 @@ Corrections from privacy lawyers and DPOs are very welcome. Open an issue with t
 
 ## Author
 
-Built by Arsad, [Beenet Software](https://beenetsoftwares.com), Chennai.
+Built by Arsad, Chennai.
 
 ## License
 
